@@ -52,17 +52,29 @@ PrismRX is an AI-driven clinical decision support tool designed to predict poten
 5. Use the Search History to revisit previous analyses.
 
 ## Folder Structure
+
 PrismRX/
+
 ├─ src/
+
 │  ├─ assets/           # Images and icons
+
 │  ├─ components/       # React components (Hero, DrugSelector, PredictionResults, etc.)
+
 │  ├─ hooks/            # Custom hooks
+
 │  ├─ integrations/     # Supabase client setup
+
 │  └─ pages/            # Main app pages
+
 ├─ public/              # Static assets
+
 ├─ tailwind.config.js
+
 ├─ package.json
+
 └─ README.md
+
 
 ## Contributing
 1. Contributions are welcome!
@@ -73,8 +85,7 @@ PrismRX/
 6. Open a Pull Request
 
 ## Authors
-Harsh Bavaskar
-Dhruvi Jain
+Harsh Bavaskar & Dhruvi Jain
 
 
 
